@@ -15,7 +15,7 @@
      limitations under the License.
 -->
 <resources>
-  <string name="app_name">Ripple</string>
+  <string name="app_name">Reple</string>
 
   <string name="tab_chats">Chats</string>
   <string name="tab_updates">Pulse</string>
@@ -37,9 +37,9 @@
   <string name="contacts_title">People</string>
   <string name="contacts_search_placeholder">Search People</string>
   <string name="settings_title">Settings</string>
-  <string name="settings_subtitle">Manage the look, privacy, and flow of your Ripple experience.</string>
+  <string name="settings_subtitle">Manage the look, privacy, and flow of your Reple experience.</string>
   <string name="profile_title">Profile</string>
-  <string name="profile_username">@ripple_mpho</string>
+  <string name="profile_username">@reple_mpho</string>
   <string name="profile_phone">+27 82 555 0199</string>
   <string name="profile_status">Building calmer ways to talk, share, and stay close.</string>
   <string name="settings_notifications">Notifications and Sounds</string>

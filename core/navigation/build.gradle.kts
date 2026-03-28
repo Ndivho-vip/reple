@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.navigation"
+  namespace = "io.ndivho.reple.navigation"
 }
 
 dependencies {

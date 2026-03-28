@@ -16,7 +16,7 @@ dependencyResolutionManagement {
     maven(url = "https://oss.sonatype.org/content/repositories/snapshots/")
   }
 }
-rootProject.name = "WhatsAppCloneCompose"
+rootProject.name = "Reple"
 include(":app")
 include(":core:designsystem")
 include(":core:navigation")

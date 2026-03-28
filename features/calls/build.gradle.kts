@@ -22,7 +22,7 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.calls"
+  namespace = "io.ndivho.reple.calls"
 }
 
 dependencies {

@@ -2,7 +2,7 @@ plugins {
   `kotlin-dsl`
 }
 
-group = "io.getstream.whatsappclone.buildlogic"
+group = "io.ndivho.reple.buildlogic"
 
 java {
   sourceCompatibility = JavaVersion.VERSION_21

@@ -23,10 +23,10 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone"
+  namespace = "io.ndivho.reple"
 
   defaultConfig {
-    applicationId = "io.getstream.whatsappclone"
+    applicationId = "io.ndivho.reple"
     minSdk = Configurations.minSdk
     targetSdk = Configurations.targetSdk
     versionCode = Configurations.versionCode

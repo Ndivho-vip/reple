@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.camera"
+  namespace = "io.ndivho.reple.camera"
 }
 
 dependencies {

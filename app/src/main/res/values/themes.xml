@@ -16,7 +16,7 @@
 -->
 <resources>
 
-  <style name="Theme.WhatsAppCloneCompose" parent="Theme.AppCompat.DayNight.NoActionBar">
+  <style name="Theme.Reple" parent="Theme.AppCompat.DayNight.NoActionBar">
     <item name="android:statusBarColor">#FFFFFF</item>
     <item name="android:navigationBarColor">#FFFFFF</item>
     <item name="android:windowBackground">#FFFFFF</item>

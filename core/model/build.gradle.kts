@@ -21,7 +21,7 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.model"
+  namespace = "io.ndivho.reple.model"
 }
 
 dependencies {

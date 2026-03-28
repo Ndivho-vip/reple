@@ -20,7 +20,7 @@
   <uses-permission android:name="android.permission.INTERNET" />
 
   <application
-    android:name=".WhatsApp"
+    android:name=".Reple"
     android:allowBackup="true"
     android:dataExtractionRules="@xml/data_extraction_rules"
     android:fullBackupContent="@xml/backup_rules"
@@ -28,7 +28,7 @@
     android:label="@string/app_name"
     android:roundIcon="@mipmap/ic_launcher_round"
     android:supportsRtl="true"
-    android:theme="@style/Theme.WhatsAppCloneCompose"
+    android:theme="@style/Theme.Reple"
     tools:targetApi="31">
     <profileable
       android:shell="true"
@@ -37,7 +37,7 @@
     <activity
       android:name=".MainActivity"
       android:exported="true"
-      android:theme="@style/Theme.WhatsAppCloneCompose"
+      android:theme="@style/Theme.Reple"
       android:windowSoftInputMode="adjustResize">
       <intent-filter>
         <action android:name="android.intent.action.MAIN" />
@@ -52,7 +52,7 @@
       android:exported="false"
       tools:node="merge">
       <meta-data
-        android:name="io.getstream.whatsappclone.initializer.MainInitializer"
+        android:name="io.ndivho.reple.initializer.MainInitializer"
         android:value="androidx.startup" />
     </provider>
   </application>

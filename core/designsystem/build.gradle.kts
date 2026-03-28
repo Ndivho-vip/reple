@@ -20,7 +20,7 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.designsystem"
+  namespace = "io.ndivho.reple.designsystem"
 }
 
 dependencies {

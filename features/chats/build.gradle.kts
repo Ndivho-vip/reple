@@ -23,7 +23,7 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.chats"
+  namespace = "io.ndivho.reple.chats"
 }
 
 secrets {

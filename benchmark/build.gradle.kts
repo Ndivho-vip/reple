@@ -26,7 +26,7 @@ tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach 
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.benchmark"
+  namespace = "io.ndivho.reple.benchmark"
   compileSdk = 34
 
   compileOptions {

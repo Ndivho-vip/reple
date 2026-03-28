@@ -20,7 +20,7 @@ plugins {
 }
 
 android {
-  namespace = "io.getstream.whatsappclone.uistate"
+  namespace = "io.ndivho.reple.uistate"
 }
 
 kotlin {

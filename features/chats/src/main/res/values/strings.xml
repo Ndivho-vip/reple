@@ -17,7 +17,7 @@
 <resources>
   <string name="demo_channels_title">Demo inbox</string>
   <string name="demo_channels_body">Add your live credentials in secrets.properties to unlock connected conversations. Until then, this screen stays useful with curated sample conversations.</string>
-  <string name="chat_title">Ripple</string>
+  <string name="chat_title">Reple</string>
   <string name="chat_search_placeholder">Search Chats</string>
   <string name="chat_clear_search">Clear search</string>
   <string name="chat_filter_all">All</string>
@@ -44,7 +44,7 @@
   <string name="chat_empty_generic_body">Try another filter or open a different conversation.</string>
   <string name="chat_unread_messages">%1$d unread messages</string>
   <string name="chat_draft_prefix">Draft</string>
-  <string name="chat_contacts_section">People on Ripple</string>
+  <string name="chat_contacts_section">People on Reple</string>
   <string name="chat_contacts_empty">No contacts match that search yet.</string>
   <string name="chat_saved_messages">Notes to Self</string>
   <string name="chat_official_label">Official</string>
@@ -58,7 +58,7 @@
   <string name="new_chat_contact">New contact</string>
   <string name="new_chat_community">New community</string>
   <string name="new_chat_frequent">Frequently contacted</string>
-  <string name="new_chat_contacts">People on Ripple</string>
+  <string name="new_chat_contacts">People on Reple</string>
   <string name="message_hint">Type your message...</string>
   <string name="message_replying_to">Replying to message</string>
   <string name="message_recording">Recording... slide left to cancel or drag up to lock.</string>
@@ -68,5 +68,5 @@
   <string name="message_recording_cancel_label">Cancel</string>
   <string name="message_recording_lock_label">Lock</string>
   <string name="message_recording_locked_label">Locked</string>
-  <string name="stream_top_bar">Ripple</string>
+  <string name="stream_top_bar">Reple</string>
 </resources>

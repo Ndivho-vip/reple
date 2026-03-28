@@ -23,7 +23,7 @@ plugins {
 }
 
 android {
-    namespace = "io.getstream.whatsappclone.video"
+    namespace = "io.ndivho.reple.video"
 }
 
 secrets {
