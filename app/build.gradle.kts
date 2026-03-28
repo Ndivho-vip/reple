@@ -38,14 +38,6 @@ android {
       excludes.add("/META-INF/{AL2.0,LGPL2.1}")
     }
   }
-
-  buildTypes {
-    create("benchmark") {
-      isDebuggable = true
-      signingConfig = getByName("debug").signingConfig
-      matchingFallbacks += listOf("release")
-    }
-  }
 }
 
 dependencies {
