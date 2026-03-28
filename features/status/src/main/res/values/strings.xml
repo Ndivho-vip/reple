@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright 2023 Stream.IO, Inc. All Rights Reserved.
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+  <string name="updates_title">Pulse</string>
+  <string name="updates_search">Search Pulse</string>
+  <string name="updates_section_stories">Stories</string>
+  <string name="updates_section_broadcasts">Broadcasts</string>
+  <string name="updates_stories_count">%1$d recent stories</string>
+  <string name="updates_broadcasts_count">%1$d live broadcasts</string>
+  <string name="updates_my_story">My story</string>
+  <string name="updates_my_story_subtitle">Share a photo, voice note, or quick thought.</string>
+  <string name="updates_empty_title">Nothing in Pulse yet</string>
+  <string name="updates_empty_search_body">No stories or broadcasts match "%1$s". Try another name or phrase.</string>
+  <string name="updates_empty_generic_body">Stories and broadcasts will show up here.</string>
+  <string name="status_back">Back</string>
+  <string name="status_reply_action">Reply privately</string>
+  <string name="status_next_action">Next</string>
+  <string name="status_tap_hint">Tap the left or right side of the screen to move through the story.</string>
+  <string name="status_story_page_counter">%1$d of %2$d</string>
+  <string name="status_missing_title">Status not available</string>
+  <string name="status_missing_body">This story is no longer available or could not be loaded.</string>
+  <string name="create_status_title">Create status</string>
+  <string name="create_status_subtitle">Design a quick Pulse update that feels native to the app.</string>
+  <string name="create_status_preview_meta">Visible to selected people for 24 hours</string>
+  <string name="create_status_format_label">Format</string>
+  <string name="create_status_mode_text">Text</string>
+  <string name="create_status_mode_photo">Photo</string>
+  <string name="create_status_mode_voice">Voice</string>
+  <string name="create_status_placeholder">What’s on your mind?</string>
+  <string name="create_status_caption_label">Caption</string>
+  <string name="create_status_theme_label">Theme</string>
+  <string name="create_status_audience_title">Audience</string>
+  <string name="create_status_audience_body">Share with close contacts, everyone, or a custom circle.</string>
+  <string name="create_status_expiry_title">Expiry</string>
+  <string name="create_status_expiry_body">Statuses disappear after 24 hours unless you keep them pinned.</string>
+  <string name="create_status_share_action">Share to Pulse</string>
+</resources>

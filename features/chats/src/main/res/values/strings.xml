@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright 2023 Stream.IO, Inc. All Rights Reserved.
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+  <string name="demo_channels_title">Demo inbox</string>
+  <string name="demo_channels_body">Add your live credentials in secrets.properties to unlock connected conversations. Until then, this screen stays useful with curated sample conversations.</string>
+  <string name="chat_title">Ripple</string>
+  <string name="chat_search_placeholder">Search Chats</string>
+  <string name="chat_clear_search">Clear search</string>
+  <string name="chat_filter_all">All</string>
+  <string name="chat_filter_unread">Unread 44</string>
+  <string name="chat_filter_favorites">Favorites</string>
+  <string name="chat_filter_groups">Groups 8</string>
+  <string name="chat_filter_unread_title">Unread</string>
+  <string name="chat_filter_favorites_title">Favorites</string>
+  <string name="chat_filter_groups_title">Groups</string>
+  <string name="chat_filter_drafts">Drafts</string>
+  <string name="chat_filter_voice_notes">Voice notes</string>
+  <string name="chat_filter_business">Business</string>
+  <string name="chat_filter_drafts_description">Show chats with saved draft messages.</string>
+  <string name="chat_filter_voice_notes_description">Show chats with voice notes and voice previews.</string>
+  <string name="chat_filter_business_description">Show business-style conversations.</string>
+  <string name="chat_manage_filters">Manage filters</string>
+  <string name="chat_manage_filters_title">Manage filters</string>
+  <string name="chat_manage_filters_body">Add the filters you want in the row, then tap a chip to apply it.</string>
+  <string name="chat_manage_filters_done">Done</string>
+  <string name="chat_manage_filters_reset">Reset</string>
+  <string name="chat_empty_title">No chats found</string>
+  <string name="chat_empty_search_body">No chats match "%1$s". Try another name, number, or phrase.</string>
+  <string name="chat_empty_filter_body">No chats are available for the %1$s filter right now.</string>
+  <string name="chat_empty_generic_body">Try another filter or open a different conversation.</string>
+  <string name="chat_unread_messages">%1$d unread messages</string>
+  <string name="chat_draft_prefix">Draft</string>
+  <string name="chat_contacts_section">People on Ripple</string>
+  <string name="chat_contacts_empty">No contacts match that search yet.</string>
+  <string name="chat_saved_messages">Notes to Self</string>
+  <string name="chat_official_label">Official</string>
+  <string name="chat_active_now">Active now</string>
+  <string name="chat_last_seen_recently">last seen recently</string>
+  <string name="chat_new_message_action">New message</string>
+  <string name="chat_quick_camera_action">Open quick actions</string>
+  <string name="new_chat_title">New chat</string>
+  <string name="new_chat_search">Search name or number</string>
+  <string name="new_chat_group">New group</string>
+  <string name="new_chat_contact">New contact</string>
+  <string name="new_chat_community">New community</string>
+  <string name="new_chat_frequent">Frequently contacted</string>
+  <string name="new_chat_contacts">People on Ripple</string>
+  <string name="message_hint">Type your message...</string>
+  <string name="message_replying_to">Replying to message</string>
+  <string name="message_recording">Recording... slide left to cancel or drag up to lock.</string>
+  <string name="message_recording_locked">Recording locked. Tap send when you\'re ready.</string>
+  <string name="message_recording_cancelling">Release to cancel voice note</string>
+  <string name="message_quick_tap_video">Hold the mic to record. Slide left to cancel or drag up to lock.</string>
+  <string name="message_recording_cancel_label">Cancel</string>
+  <string name="message_recording_lock_label">Lock</string>
+  <string name="message_recording_locked_label">Locked</string>
+  <string name="stream_top_bar">Ripple</string>
+</resources>

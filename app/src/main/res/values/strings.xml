@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright 2023 Stream.IO, Inc. All Rights Reserved.
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+  <string name="app_name">Ripple</string>
+
+  <string name="tab_chats">Chats</string>
+  <string name="tab_updates">Pulse</string>
+  <string name="tab_communities">Spaces</string>
+  <string name="tab_calls">Calls</string>
+  <string name="tab_users">People</string>
+  <string name="tab_groups">Spaces</string>
+  <string name="tab_contacts">People</string>
+  <string name="tab_pulse">Pulse</string>
+  <string name="tab_settings">Settings</string>
+  <string name="tab_profile">Profile</string>
+  <string name="home_meta_ai">Ask Aura</string>
+  <string name="home_new_chat_action">New chat</string>
+  <string name="home_start_call_action">Start call</string>
+  <string name="home_compose_action">Compose</string>
+  <string name="home_secondary_action">Quick action</string>
+  <string name="home_pulse_note_action">New update</string>
+  <string name="home_pulse_story_action">New story</string>
+  <string name="contacts_title">People</string>
+  <string name="contacts_search_placeholder">Search People</string>
+  <string name="settings_title">Settings</string>
+  <string name="settings_subtitle">Manage the look, privacy, and flow of your Ripple experience.</string>
+  <string name="profile_title">Profile</string>
+  <string name="profile_username">@ripple_mpho</string>
+  <string name="profile_phone">+27 82 555 0199</string>
+  <string name="profile_status">Building calmer ways to talk, share, and stay close.</string>
+  <string name="settings_notifications">Notifications and Sounds</string>
+  <string name="settings_privacy">Privacy and Security</string>
+  <string name="settings_data">Data and Storage</string>
+  <string name="settings_chat">Conversation Settings</string>
+  <string name="settings_devices">Connections</string>
+  <string name="settings_help">Help</string>
+  <string name="settings_notifications_subtitle">Message previews, vibration, popup alerts</string>
+  <string name="settings_privacy_subtitle">Blocked users, passcode, active sessions</string>
+  <string name="settings_data_subtitle">Network usage, media auto-download</string>
+  <string name="settings_chat_subtitle">Text size, wallpapers, archive behavior</string>
+  <string name="settings_devices_subtitle">Desktop, tablet, and browser connections</string>
+  <string name="settings_help_subtitle">FAQ, contact support, feature feedback</string>
+</resources>
